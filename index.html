@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figma to html</title>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <meta name="author" content="lizb" />
+  <meta name="description" content="Figma 디자인을 HTML, CSS, JavaScript로 구현한 웹 페이지입니다." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Figma to HTML 구현" />
+  <meta property="og:description" content="Figma 디자인을 기반으로 HTML, CSS, JavaScript로 구현한 결과물" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://example.com/og-image.png" />
+
+  <link rel="icon" href="./img/favicon.ico" />
+  <meta name="theme-color" content="#ffffff" />
+</head>
+
+<body>
+  <div class="fixed-arrow">arrow</div>
+
+  <!-- ================= header ================= -->
+  <header>
+    <div class="inner">
+      <h1>Logo</h1>
+      <ul class="nav-list">
+        <li><a href="#">menu01</a></li>
+        <li><a href="#">menu02</a></li>
+        <li><a href="#">menu03</a></li>
+        <li><a href="#">menu04</a></li>
+        <li><a href="#">menu05</a></li>
+      </ul>
+      <a href="#" class="mob-nav-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= sec-1 : hero slider ================= -->
+  <section class="sec-1" id="sec-1">
+    <!-- slider background -->
+    <div class="hero-slider">
+      <div class="hero-track">
+        <div class="hero-slide is-active" style="background-image:url('./img/slide1.jpg');"></div>
+        <div class="hero-slide" style="background-image:url('./img/slide2.jpg');"></div>
+        <div class="hero-slide" style="background-image:url('./img/slide3.jpg');"></div>
+      </div>
+
+      <button class="hero-btn hero-prev" type="button">‹</button>
+      <button class="hero-btn hero-next" type="button">›</button>
+
+      <div class="hero-dots">
+        <button class="hero-dot is-active" type="button"></button>
+        <button class="hero-dot" type="button"></button>
+        <button class="hero-dot" type="button"></button>
+      </div>
+    </div>
+
+    <!-- text overlay -->
+    <div class="tit-wrap">
+      <h2 class="tit" data-aos="fade-up">section1 title</h2>
+      <p class="txt" data-aos="fade-up" data-aos-delay="100">
+        연출을 결과물에 들어가는 분야에서 텍스트로, 이용된다. 때로 글로도 시각
+        입숨은 시각 프로젝트 그래픽 로렘 내용이 때로 모형의 입숨을 표준 채우기
+        내용이 채우기 디자인 용도로 사용된다. 때 사용된다.
+      </p>
+      <a href="#" class="btn" data-aos="fade-up" data-aos-delay="200">button</a>
+    </div>
+  </section>
+
+  <!-- ================= sec-2 ================= -->
+  <section class="sec-2" id="sec-2">
+    <div class="inner">
+      <div class="tit-wrap">
+        <div class="circle"></div>
+        <h2 class="tit">section2 title</h2>
+        <p class="txt">
+          연출을 결과물에 들어가는 분야에서 텍스트로, 이용된다. 때로 글로도 시각
+          입숨은 시각 프로젝트 그래픽 로렘 내용이 때로 모형의 입숨을 표준 채우기
+          내용이 채우기 디자인 용도로 사용된다. 때 사용된다.
+        </p>
+      </div>
+
+      <ul class="sec-2-lst">
+        <li data-aos="fade-up"><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+        <li data-aos="fade-up" data-aos-delay="50"><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+        <li data-aos="fade-up" data-aos-delay="100"><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+        <li data-aos="fade-up" data-aos-delay="150"><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= sec-3 ================= -->
+  <section class="sec-3" id="sec-3">
+    <div class="tit-wrap">
+      <h2 class="tit">section3 title</h2>
+      <p class="txt">설명 텍스트</p>
+      <a href="#" class="btn">button</a>
+    </div>
+    <div class="img-wrap"></div>
+  </section>
+
+  <!-- ================= sec-4 ================= -->
+  <section class="sec-4" id="sec-4">
+    <div class="inner">
+      <div class="tit-wrap">
+        <h2 class="tit">section4 title</h2>
+        <p class="txt">설명 텍스트</p>
+        <a href="#" class="btn">button</a>
+      </div>
+
+      <ul class="sec-4-lst">
+        <li><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+        <li><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+        <li><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+        <li><a href="#"><h4>title</h4><p>설명 텍스트</p></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= sec-5 ================= -->
+  <section class="sec-5" id="sec-5">
+    <ul class="sec-5-menu">
+      <li><a href="#"><span>menu-0</span><span>hello</span></a></li>
+      <li><a href="#"><span>menu-1</span><span>java</span></a></li>
+      <li><a href="#"><span>menu-2</span><span>script</span></a></li>
+      <li><a href="#"><span>menu-3</span><span>work</span></a></li>
+    </ul>
+
+    <div class="sec-5-content-wrap">
+      <div class="content con-0">
+        <h2 class="tit">title-0</h2>
+        <p class="txt">Lorem ipsum dolor sit amet.</p>
+        <a href="#" class="btn">more view</a>
+      </div>
+      <div class="content con-1">
+        <h2 class="tit">title-1</h2>
+        <p class="txt">Lorem ipsum dolor sit amet.</p>
+        <a href="#" class="btn">more view</a>
+      </div>
+      <div class="content con-2">
+        <h2 class="tit">title-2</h2>
+        <p class="txt">Lorem ipsum dolor sit amet.</p>
+        <a href="#" class="btn">more view</a>
+      </div>
+      <div class="content con-3">
+        <h2 class="tit">title-3</h2>
+        <p class="txt">Lorem ipsum dolor sit amet.</p>
+        <a href="#" class="btn">more view</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= footer ================= -->
+  <footer>
+    <div class="inner">
+      <div class="left-wrap">
+        <h5>LOGO</h5>
+        <p>copyright 2026 Liz.B All right reserved</p>
+      </div>
+      <div class="sns-wrap">
+        <a href="#" class="sns-icon"><img src="./img/foot-icon-1.png" alt=""></a>
+        <a href="#" class="sns-icon"><img src="./img/foot-icon-2.png" alt=""></a>
+        <a href="#" class="sns-icon"><img src="./img/foot-icon-3.png" alt=""></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
